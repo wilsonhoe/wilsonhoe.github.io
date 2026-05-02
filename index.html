@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wilson Hoe — Notion Templates for Freelancers & Traders</title>
+    <meta name="description" content="Professional Notion templates for freelancers, solopreneurs, and crypto traders. Finance Dashboard, Content Calendar, Business Bundle, and Crypto Trading Journal. One-time payment. Instant delivery.">
+    <meta name="keywords" content="notion templates, finance dashboard, content calendar, crypto trading journal, freelancer tools, solopreneur, budget tracker, expense tracker">
+    <meta property="og:title" content="Wilson Hoe — Notion Templates for Freelancers & Traders">
+    <meta property="og:description" content="Professional Notion templates to manage your freelance finances, plan content, and track crypto trades. One-time payment. Instant delivery.">
+    <meta property="og:image" content="https://wilsonhoe.github.io/notion-finance-dashboard/ph-hero-2400x1800.png">
+    <meta property="og:url" content="https://wilsonhoe.github.io">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Wilson Hoe — Notion Templates">
+    <meta name="twitter:description" content="Notion templates for freelancers & traders. Finance Dashboard, Content Calendar, Business Bundle, Crypto Journal.">
+    <meta name="twitter:image" content="https://wilsonhoe.github.io/notion-finance-dashboard/twitter-card-1200x675.png">
+    <link rel="canonical" href="https://wilsonhoe.github.io">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Store",
+      "name": "Wilson Hoe Notion Templates",
+      "description": "Professional Notion templates for freelancers, solopreneurs, and crypto traders.",
+      "url": "https://wilsonhoe.github.io",
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "name": "Finance Dashboard",
+          "price": "39",
+          "priceCurrency": "USD",
+          "description": "7 connected databases for freelance money management"
+        },
+        {
+          "@type": "Offer",
+          "name": "Content Calendar",
+          "price": "29",
+          "priceCurrency": "USD",
+          "description": "Plan 30 days of content in 30 minutes"
+        },
+        {
+          "@type": "Offer",
+          "name": "Business Bundle",
+          "price": "59",
+          "priceCurrency": "USD",
+          "description": "Finance Dashboard + Content Calendar, save $9"
+        },
+        {
+          "@type": "Offer",
+          "name": "Crypto Trading Journal Pro",
+          "price": "24",
+          "priceCurrency": "USD",
+          "description": "Track trades, analyze strategies, log market sentiment"
+        }
+      ]
+    }
+    </script>
+    <!-- Plausible Analytics (privacy-friendly, no cookies) -->
+    <!-- Add: <script defer data-domain="wilsonhoe.github.io" src="https://plausible.io/js/script.js"></script> -->
+    <style>
+        :root {
+            --primary: #667eea;
+            --primary-dark: #5a6fd6;
+            --accent: #10b981;
+            --bg-dark: #0f172a;
+            --bg-card: #1e293b;
+            --bg-card-hover: #2d3a5c;
+            --text-primary: #e2e8f0;
+            --text-secondary: #94a3b8;
+            --text-muted: #64748b;
+            --border: #334155;
+            --danger: #ef4444;
+            --warning: #f59e0b;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: var(--bg-dark);
+            color: var(--text-primary);
+            line-height: 1.6;
+        }
+        /* Nav */
+        nav {
+            background: rgba(15, 23, 42, 0.95);
+            backdrop-filter: blur(10px);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            padding: 12px 20px;
+            border-bottom: 1px solid var(--border);
+        }
+        nav .inner {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        nav .logo {
+            font-weight: 800;
+            font-size: 1.2em;
+            color: var(--primary);
+            text-decoration: none;
+        }
+        nav .logo span { color: var(--text-secondary); font-weight: 400; }
+        nav .nav-links { display: flex; gap: 20px; }
+        nav .nav-links a { color: var(--text-secondary); text-decoration: none; font-size: 0.9em; }
+        nav .nav-links a:hover { color: var(--primary); }
+
+        /* Hero */
+        .hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 100px 20px 80px;
+            text-align: center;
+        }
+        .hero h1 {
+            font-size: 3em;
+            font-weight: 800;
+            color: #fff;
+            margin-bottom: 20px;
+            line-height: 1.15;
+        }
+        .hero .subtitle {
+            font-size: 1.3em;
+            color: rgba(255,255,255,0.9);
+            max-width: 700px;
+            margin: 0 auto 30px;
+        }
+        .hero .stats {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+        .hero .stat {
+            text-align: center;
+        }
+        .hero .stat-number {
+            font-size: 2em;
+            font-weight: 800;
+            color: #fff;
+        }
+        .hero .stat-label {
+            font-size: 0.85em;
+            color: rgba(255,255,255,0.7);
+        }
+
+        /* Badge */
+        .badge {
+            display: inline-block;
+            background: rgba(255,255,255,0.2);
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+
+        /* Products Grid */
+        .products {
+            padding: 80px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .products h2 {
+            font-size: 2.2em;
+            text-align: center;
+            margin-bottom: 15px;
+            color: #fff;
+        }
+        .products .subtitle {
+            text-align: center;
+            color: var(--text-secondary);
+            margin-bottom: 50px;
+            font-size: 1.1em;
+        }
+        .products-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+        .product-card {
+            background: var(--bg-card);
+            border-radius: 20px;
+            padding: 35px 30px;
+            border: 2px solid var(--border);
+            transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
+            display: flex;
+            flex-direction: column;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+        }
+        .product-card.featured {
+            border-color: var(--primary);
+            background: linear-gradient(135deg, var(--bg-card) 0%, var(--bg-card-hover) 100%);
+            position: relative;
+        }
+        .product-card.featured::before {
+            content: "⭐ BEST VALUE";
+            position: absolute;
+            top: -14px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--primary);
+            color: #fff;
+            padding: 4px 16px;
+            border-radius: 20px;
+            font-size: 0.75em;
+            font-weight: 700;
+        }
+        .product-icon { font-size: 2.5em; margin-bottom: 15px; }
+        .product-name {
+            font-size: 1.3em;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 8px;
+        }
+        .product-desc {
+            color: var(--text-secondary);
+            font-size: 0.95em;
+            margin-bottom: 20px;
+            flex: 1;
+        }
+        .product-price {
+            font-size: 2.2em;
+            font-weight: 800;
+            color: var(--primary);
+            margin-bottom: 5px;
+        }
+        .product-price-note {
+            font-size: 0.85em;
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+        .product-features {
+            list-style: none;
+            margin-bottom: 25px;
+        }
+        .product-features li {
+            padding: 5px 0;
+            font-size: 0.9em;
+            color: var(--text-secondary);
+        }
+        .product-features li::before {
+            content: "✓ ";
+            color: var(--accent);
+            font-weight: 700;
+        }
+
+        /* Buttons */
+        .btn {
+            display: inline-block;
+            padding: 14px 28px;
+            border-radius: 12px;
+            font-size: 1.05em;
+            font-weight: 700;
+            text-decoration: none;
+            transition: transform 0.2s, box-shadow 0.2s;
+            cursor: pointer;
+            text-align: center;
+        }
+        .btn:hover { transform: translateY(-2px); box-shadow: 0 8px 25px rgba(0,0,0,0.3); }
+        .btn-primary { background: var(--primary); color: #fff; }
+        .btn-accent { background: var(--accent); color: #fff; }
+        .btn-outline { background: transparent; color: var(--primary); border: 2px solid var(--primary); }
+        .btn-full { display: block; width: 100%; }
+        .btn-sm { padding: 10px 20px; font-size: 0.9em; }
+
+        /* Waitlist / Email Capture */
+        .waitlist-section {
+            padding: 80px 20px;
+            background: linear-gradient(135deg, #0f172a 0%, #1a1f3a 100%);
+        }
+        .waitlist-box {
+            max-width: 600px;
+            margin: 0 auto;
+            text-align: center;
+            background: var(--bg-card);
+            border-radius: 20px;
+            padding: 50px 40px;
+            border: 2px solid var(--border);
+        }
+        .waitlist-box h2 { font-size: 1.8em; color: #fff; margin-bottom: 15px; }
+        .waitlist-box p { color: var(--text-secondary); margin-bottom: 30px; }
+        .email-form {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .email-form input[type="email"] {
+            flex: 1;
+            min-width: 250px;
+            padding: 14px 18px;
+            border-radius: 12px;
+            border: 2px solid var(--border);
+            background: var(--bg-dark);
+            color: #fff;
+            font-size: 1em;
+            outline: none;
+        }
+        .email-form input[type="email"]:focus { border-color: var(--primary); }
+        .email-form .btn { flex-shrink: 0; }
+
+        /* Guarantee */
+        .guarantee {
+            text-align: center;
+            padding: 40px 20px;
+            background: var(--bg-card);
+            border-radius: 16px;
+            margin: 60px auto;
+            max-width: 600px;
+        }
+        .guarantee .icon { font-size: 3em; margin-bottom: 15px; }
+        .guarantee h3 { color: #fff; margin-bottom: 10px; }
+        .guarantee p { color: var(--text-secondary); }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            padding: 40px 20px;
+            color: var(--text-muted);
+            font-size: 0.85em;
+            border-top: 1px solid var(--border);
+        }
+        footer a { color: var(--primary); text-decoration: none; }
+
+        /* Platform badges */
+        .platform-note {
+            text-align: center;
+            padding: 15px;
+            background: rgba(102, 126, 234, 0.1);
+            border-radius: 12px;
+            margin: 30px auto 0;
+            max-width: 500px;
+            color: var(--text-secondary);
+            font-size: 0.9em;
+        }
+        .platform-note strong { color: var(--primary); }
+
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2em; }
+            .hero .subtitle { font-size: 1.1em; }
+            .products-grid { grid-template-columns: 1fr; }
+            nav .nav-links { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav>
+    <div class="inner">
+        <a href="https://wilsonhoe.github.io" class="logo">WilsonHoe<span>.templates</span></a>
+        <div class="nav-links">
+            <a href="#products">Templates</a>
+            <a href="#waitlist">Get Access</a>
+            <a href="#faq">FAQ</a>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="badge">🚀 New: Crypto Trading Journal Pro just launched</div>
+    <h1>Notion Templates That<br>Actually Work For Your Business</h1>
+    <p class="subtitle">Track finances, plan content, and journal your crypto trades — all in Notion. One-time payment. No subscription. Works with free Notion.</p>
+    <div class="stats">
+        <div class="stat">
+            <div class="stat-number">4</div>
+            <div class="stat-label">Templates</div>
+        </div>
+        <div class="stat">
+            <div class="stat-number">20+</div>
+            <div class="stat-label">Databases</div>
+        </div>
+        <div class="stat">
+            <div class="stat-number">0</div>
+            <div class="stat-label">Subscriptions</div>
+        </div>
+        <div class="stat">
+            <div class="stat-number">30-day</div>
+            <div class="stat-label">Money-back</div>
+        </div>
+    </div>
+</section>
+
+<!-- Products Section -->
+<section class="products" id="products">
+    <h2>Choose Your Template</h2>
+    <p class="subtitle">Built by a freelancer, for freelancers. Every template works with Notion's free plan.</p>
+    <div class="products-grid">
+
+        <!-- Finance Dashboard -->
+        <a href="/notion-finance-dashboard" style="text-decoration: none; color: inherit;">
+        <div class="product-card">
+            <div class="product-icon">📊</div>
+            <div class="product-name">Finance Dashboard</div>
+            <div class="product-desc">The all-in-one Notion template for tracking income, expenses, budgets, and financial goals.</div>
+            <div class="product-price">$39</div>
+            <div class="product-price-note">One-time payment</div>
+            <ul class="product-features">
+                <li>7 connected databases</li>
+                <li>Income & Expense Tracker</li>
+                <li>Monthly Budget Planner</li>
+                <li>6-Month Cash Flow Forecast</li>
+                <li>Invoice Management</li>
+                <li>Tax Estimator</li>
+                <li>Financial Goals Dashboard</li>
+                <li>Net Worth Calculator</li>
+            </ul>
+            <div class="btn btn-outline btn-full">View Details →</div>
+        </div>
+        </a>
+
+        <!-- Content Calendar -->
+        <div class="product-card">
+            <div class="product-icon">📅</div>
+            <div class="product-name">Content Calendar</div>
+            <div class="product-desc">Plan 30 days of content in 30 minutes. Never stare at a blank screen again.</div>
+            <div class="product-price">$29</div>
+            <div class="product-price-note">One-time payment</div>
+            <ul class="product-features">
+                <li>6 connected databases</li>
+                <li>Content Pipeline Board</li>
+                <li>Weekly Planner</li>
+                <li>Post Templates (4 platforms)</li>
+                <li>Hashtag Bank</li>
+                <li>Engagement Tracker</li>
+                <li>Analytics Dashboard</li>
+            </ul>
+            <a href="#waitlist" class="btn btn-outline btn-full">Join Waitlist →</a>
+        </div>
+
+        <!-- Business Bundle (Featured) -->
+        <div class="product-card featured">
+            <div class="product-icon">💼</div>
+            <div class="product-name">Business Bundle</div>
+            <div class="product-desc">Finance Dashboard + Content Calendar. Everything a solopreneur needs in one bundle.</div>
+            <div class="product-price">$59</div>
+            <div class="product-price-note">Save $9 — One-time payment</div>
+            <ul class="product-features">
+                <li>Everything in Finance Dashboard</li>
+                <li>Everything in Content Calendar</li>
+                <li>13 connected databases total</li>
+                <li>Complete freelance business system</li>
+                <li>Save $9 vs buying separately</li>
+            </ul>
+            <a href="#waitlist" class="btn btn-primary btn-full">Join Waitlist →</a>
+        </div>
+
+        <!-- Crypto Trading Journal -->
+        <div class="product-card">
+            <div class="product-icon">📈</div>
+            <div class="product-name">Crypto Trading Journal Pro</div>
+            <div class="product-desc">Stop guessing, start tracking. The complete crypto journal with auto-calculating formulas and strategy analysis.</div>
+            <div class="product-price">$24</div>
+            <div class="product-price-note">One-time payment</div>
+            <ul class="product-features">
+                <li>6 interconnected databases</li>
+                <li>Daily Trade Log (auto P&L)</li>
+                <li>Trade Analysis Dashboard</li>
+                <li>Strategy Tracker</li>
+                <li>Market Sentiment Log</li>
+                <li>Weekly & Monthly Reviews</li>
+                <li>Dark theme, mobile-optimized</li>
+            </ul>
+            <a href="#waitlist" class="btn btn-outline btn-full">Join Waitlist →</a>
+        </div>
+
+    </div>
+
+    <div class="platform-note">
+        📦 <strong>Multiple platforms coming soon!</strong> Payhip, Ko-fi, Lemon Squeezy — pick your favorite. Join the waitlist for early access.
+    </div>
+</section>
+
+<!-- Guarantee -->
+<div style="padding: 0 20px;">
+    <div class="guarantee">
+        <div class="icon">🛡️</div>
+        <h3>30-Day Money-Back Guarantee</h3>
+        <p>If any template doesn't meet your expectations, get a full refund. No questions asked. We stand behind every product.</p>
+    </div>
+</div>
+
+<!-- Waitlist Section -->
+<section class="waitlist-section" id="waitlist">
+    <div class="waitlist-box">
+        <h2>🚀 Get Early Access</h2>
+        <p>We're setting up new distribution platforms. Enter your email and be first to know when templates are available for purchase — plus get <strong>20% off</strong> at launch.</p>
+        <form class="email-form" action="https://formsubmit.co/lisamolbot@gmail.com" method="POST">
+            <input type="email" name="email" placeholder="your@email.com" required>
+            <input type="hidden" name="_subject" value="Wilson Hoe Templates — Waitlist Signup">
+            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_next" value="https://wilsonhoe.github.io/thanks">
+            <button type="submit" class="btn btn-primary">Get 20% Off at Launch</button>
+        </form>
+        <p style="margin-top: 15px; font-size: 0.8em; color: var(--text-muted);">No spam. Unsubscribe anytime. We'll only email when products go live.</p>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section class="products" id="faq" style="max-width: 800px;">
+    <h2>Frequently Asked Questions</h2>
+    <div style="margin-top: 30px;">
+        <details class="faq-item" style="margin-bottom: 15px;">
+            <summary style="background: var(--bg-card); padding: 15px 20px; border-radius: 12px; cursor: pointer; font-weight: 600; color: #fff;">Do I need a paid Notion account?</summary>
+            <div style="padding: 15px 20px; color: var(--text-secondary);">No! All templates work perfectly with Notion's free plan. No paid subscription needed.</div>
+        </details>
+        <details class="faq-item" style="margin-bottom: 15px;">
+            <summary style="background: var(--bg-card); padding: 15px 20px; border-radius: 12px; cursor: pointer; font-weight: 600; color: #fff;">How do I set up a template?</summary>
+            <div style="padding: 15px 20px; color: var(--text-secondary);">After purchase, you'll get a link to duplicate the template into your Notion workspace. All formulas and databases are pre-built — just duplicate and start using it.</div>
+        </details>
+        <details class="faq-item" style="margin-bottom: 15px;">
+            <summary style="background: var(--bg-card); padding: 15px 20px; border-radius: 12px; cursor: pointer; font-weight: 600; color: #fff;">Is this a subscription?</summary>
+            <div style="padding: 15px 20px; color: var(--text-secondary);">No, every template is a one-time payment. You own it forever. No monthly fees, no recurring charges.</div>
+        </details>
+        <details class="faq-item" style="margin-bottom: 15px;">
+            <summary style="background: var(--bg-card); padding: 15px 20px; border-radius: 12px; cursor: pointer; font-weight: 600; color: #fff;">Can I customize the templates?</summary>
+            <div style="padding: 15px 20px; color: var(--text-secondary);">Absolutely! Since they're Notion templates, you can modify everything — add properties, change views, adjust formulas, or rename categories to fit your workflow.</div>
+        </details>
+        <details class="faq-item" style="margin-bottom: 15px;">
+            <summary style="background: var(--bg-card); padding: 15px 20px; border-radius: 12px; cursor: pointer; font-weight: 600; color: #fff;">What payment methods do you accept?</summary>
+            <div style="padding: 15px 20px; color: var(--text-secondary);">We accept all major credit cards, PayPal, and Apple Pay through our secure payment platforms (Payhip, Ko-fi, Lemon Squeezy).</div>
+        </details>
+        <details class="faq-item" style="margin-bottom: 15px;">
+            <summary style="background: var(--bg-card); padding: 15px 20px; border-radius: 12px; cursor: pointer; font-weight: 600; color: #fff;">Who makes these templates?</summary>
+            <div style="padding: 15px 20px; color: var(--text-secondary);">Wilson Hoe — a Singapore-based real estate professional and solopreneur who builds Notion templates to solve real business problems. Every template is battle-tested in real workflows.</div>
+        </details>
+    </div>
+</section>
+
+<!-- Final CTA -->
+<section class="hero" style="padding: 60px 20px;">
+    <h2>Ready to Level Up Your Business?</h2>
+    <p class="subtitle">Stop building from scratch. Start with templates that work.</p>
+    <div style="margin-top: 25px;">
+        <a href="#waitlist" class="btn btn-primary" style="font-size: 1.2em;">Join the Waitlist — Get 20% Off</a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Wilson Hoe Templates | <a href="https://twitter.com/wilsonhoe_">Twitter/X</a> | <a href="mailto:lisamolbot@gmail.com">Contact</a></p>
+    <p style="margin-top: 8px;">Built for freelancers & traders, by a freelancer.</p>
+</footer>
+
+</body>
+</html>
